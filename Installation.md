@@ -3,7 +3,7 @@ Beavero is a Ruby project (gem) hosted online on RubyGems.
 First of all you need Ruby installed in your computer (see [ruby-lang](https://www.ruby-lang.org/en/documentation/installation/) for detailed instructions).
 
 Ruby should install along with Gem - the Ruby package manager.
-These two commands should return your version of applications (your versions may be newer):  
+These two commands should return your versions of applications (versions may  differ):  
 ```
 $ ruby -v
 > ruby 2.3.1p112 (2016-04-26 revision 54768) [x86_64-linux]
